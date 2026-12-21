@@ -25,4 +25,4 @@ getgenv().__BANANA_SCRIPT_ROUTE = "kaitunracev3pulllever"
 
 return loadstring(game:HttpGet(
     "https://banana-hub.xyz/loader/banana.lua"
-))()]
+))()
