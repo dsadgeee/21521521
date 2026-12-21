@@ -1,6 +1,6 @@
 -- [EN] Target race to upgrade: "Human", "Mink", "Fishman" (or "Fish"), "Skypiea" (or "Sky", "Angel"), "Cyborg", "Ghoul"
 -- [VI] Tộc muốn nâng cấp: "Human", "Mink", "Fishman" (hoặc "Fish"), "Skypiea" (hoặc "Sky", "Angel"), "Cyborg", "Ghoul"
-getgenv().FocusRace = "Mink"
+getgenv().FocusRace = "Fishman"
 
 -- [EN] Random Race mode: if true, keep & upgrade your current race instead of rerolling to FocusRace
 -- [VI] Chế độ Random Race: nếu bật (true) thì có tộc nào cày tộc đó, không tự động đổi sang FocusRace
